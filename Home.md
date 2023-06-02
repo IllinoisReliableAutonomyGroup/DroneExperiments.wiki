@@ -4,3 +4,4 @@ Welcome to the DroneExperiments Wiki!
 1. [Introduction](getstarted/introduction.md)
 2. [Hardware setup](getstarted/hardware_setup.md)
 3. [Raspberry configuration for navio2](getstarted/raspberry_configuration_for_navio2.md)
+4. [Sensor calibration and parameter setup for Ardupilot](getstarted/sensor_calibration_and_parameter_setup_for_ardupilot.md)
