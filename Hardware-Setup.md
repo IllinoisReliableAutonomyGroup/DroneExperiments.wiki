@@ -2,6 +2,8 @@
 
 # Radio Controller
 FrSKY Taranis Plus
+![Radio Controller](./Wiki_Images/Taranis_controller.jpg)
+
 
 
 # Ground Control Station
