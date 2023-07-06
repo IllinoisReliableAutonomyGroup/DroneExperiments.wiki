@@ -6,5 +6,5 @@ Welcome to the DroneExperiments Wiki!
 3. [Raspberry configuration for navio2](getstarted/raspberry_configuration_for_navio2.md)
 4. [Ground control stations](getstarted/ground_control_stations.md)
 5. [Sensor calibration and parameter setup for Ardupilot](getstarted/sensor_calibration_and_parameter_setup_for_ardupilot.md)
-6. [ViconMavlink](getstarted/Using Vicon and ViconMavlink.md)
+6. [ViconMavlink](getstarted/Using Vicon and ViconMavlink)
 7. [ROS and some helper nodes](getstarted/ros_and_some_helper_nodes.md)
