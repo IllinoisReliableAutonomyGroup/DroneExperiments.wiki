@@ -8,4 +8,6 @@ After installing Mission Planner, you can navigate to the file and open using mo
 ```
 gcs@gcs-ThinkPad-T540p:~/Apps/MissionPlanner-latest$ mono MissionPlanner.exe
 ```
+
+Go into the SETUP -> Mandatory Hardware to complete initial calibrations
 # MAVProxy
