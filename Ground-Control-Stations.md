@@ -10,4 +10,7 @@ gcs@gcs-ThinkPad-T540p:~/Apps/MissionPlanner-latest$ mono MissionPlanner.exe
 ```
 
 Go into the SETUP -> Mandatory Hardware to complete initial calibrations
+
+![](https://github.com/IllinoisReliableAutonomyGroup/DroneExperiments/blob/main/Wiki_Images/Screenshot%20from%202023-07-06%2016-37-23.png)
+
 # MAVProxy
