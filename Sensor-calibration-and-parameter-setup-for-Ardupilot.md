@@ -1,6 +1,6 @@
 ## Parameters
 
-These can be inputed through the command terminal of MAVProxy.
+These can be inputed through the command terminal of MAVProxy or manually through the Mission Planner window.
 ```
 # setup the transimitter channels
 param set RCMAP_ROLL 2
