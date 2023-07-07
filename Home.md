@@ -1,7 +1,7 @@
 Welcome to the DroneExperiments Wiki!
 
 ## Get started
-1. [Introduction](getstarted/introduction.md)
+1. [Introduction](Introduction)
 2. [Hardware Setup](Drone-Hardware-Setup)
 3. [Raspberry configuration for navio2](getstarted/raspberry_configuration_for_navio2.md)
 4. [Ground Control Stations](Ground-Control-Stations)
